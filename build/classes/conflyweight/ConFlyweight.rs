@@ -1,0 +1,3 @@
+conflyweight.ArbolCompartido
+conflyweight.Fabrica
+conflyweight.ConFlyweight
